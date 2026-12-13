@@ -1012,6 +1012,2347 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "MCXA176VLL"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -5.588 1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCXA176VLL"
+			(at 6.604 1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/MCXAP144M240F61.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NXP MCX A17 MCXA176VLL Essential Arm® Cortex® M33 MCU with 180 MHz and Rich Serial Peripherals"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mcu, nxp, arm, m33, usb, can"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MCXA176VLL_1_1"
+			(rectangle
+				(start -6.35 0)
+				(end 6.35 -25.4)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at 8.89 -8.89 180)
+				(length 2.54)
+				(name "VREFH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 8.89 -12.7 180)
+				(length 2.54)
+				(name "VDD_ANA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 8.89 -17.78 180)
+				(length 2.54)
+				(name "VDD_USB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[12,32,46,64,74,96]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 2.54 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[15,33,47,65,75,95]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "MCXA176VLL_2_1"
+			(rectangle
+				(start -12.7 0)
+				(end 12.7 -233.68)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -72.39 180)
+				(length 2.54)
+				(name "P1_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT0_MAT2" output line)
+				(alternate "CT_INP8" input line)
+				(alternate "FLEXIO0_D16" bidirectional line)
+				(alternate "FREQME_CLK_IN0" input line)
+				(alternate "I3C0_SDA" bidirectional line)
+				(alternate "LPI2C2_SDA" bidirectional line)
+				(alternate "LPUART1_RXD" input line)
+				(alternate "SmartDMA_PIO4" bidirectional line)
+				(alternate "WUU0_IN10" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -74.93 180)
+				(length 2.54)
+				(name "P1_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT0_MAT3" output line)
+				(alternate "CT_INP9" input line)
+				(alternate "FLEXIO0_D17" bidirectional line)
+				(alternate "FREQME_CLK_IN1" input line)
+				(alternate "I3C0_SCL" bidirectional line)
+				(alternate "LPI2C2_SCL" bidirectional line)
+				(alternate "LPUART1_TXD" output line)
+				(alternate "SmartDMA_PIO5" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -77.47 180)
+				(length 2.54)
+				(name "P1_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A8" input line)
+				(alternate "CAN0_TXD" output line)
+				(alternate "CT2_MAT0" output line)
+				(alternate "FLEXIO0_D18" bidirectional line)
+				(alternate "LPI2C2_SDAS" bidirectional line)
+				(alternate "LPUART1_RTS_B" output line)
+				(alternate "SmartDMA_PIO6" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -80.01 180)
+				(length 2.54)
+				(name "P1_11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A9" input line)
+				(alternate "CAN0_RXD" input line)
+				(alternate "CT2_MAT1" output line)
+				(alternate "FLEXIO0_D19" bidirectional line)
+				(alternate "I3C0_PUR" bidirectional line)
+				(alternate "LPI2C2_SCLS" bidirectional line)
+				(alternate "LPUART1_CTS_B" input line)
+				(alternate "SmartDMA_PIO7" bidirectional line)
+				(alternate "TRIG_OUT2" output line)
+				(alternate "WUU0_IN11" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -82.55 180)
+				(length 2.54)
+				(name "P1_12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A10" input line)
+				(alternate "CT2_MAT2" output line)
+				(alternate "FLEXIO0_D20" bidirectional line)
+				(alternate "LPI2C1_SDA" bidirectional line)
+				(alternate "LPUART2_RXD" input line)
+				(alternate "SmartDMA_PIO8" bidirectional line)
+				(alternate "WUU0_IN12" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -85.09 180)
+				(length 2.54)
+				(name "P1_13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A11" input line)
+				(alternate "CT2_MAT3" output line)
+				(alternate "FLEXIO0_D21" bidirectional line)
+				(alternate "LPI2C1_SCL" bidirectional line)
+				(alternate "LPUART2_TXD" output line)
+				(alternate "SmartDMA_PIO9" bidirectional line)
+				(alternate "TRIG_IN3" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -87.63 180)
+				(length 2.54)
+				(name "P1_14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A12" input line)
+				(alternate "CT3_MAT0" output line)
+				(alternate "FLEXIO0_D22" bidirectional line)
+				(alternate "LPI2C1_SCLS" bidirectional line)
+				(alternate "LPUART2_RTS_B" output line)
+				(alternate "SmartDMA_PIO10" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -90.17 180)
+				(length 2.54)
+				(name "P1_15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A13" input line)
+				(alternate "CT3_MAT1" output line)
+				(alternate "FLEXIO0_D23" bidirectional line)
+				(alternate "LPI2C1_SDAS" bidirectional line)
+				(alternate "LPUART2_CTS_B" input line)
+				(alternate "SmartDMA_PIO11" bidirectional line)
+				(alternate "WUU0_IN13" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -92.71 180)
+				(length 2.54)
+				(name "P1_29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RESET_B" input line)
+				(alternate "SPC_LPREQ" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -95.25 180)
+				(length 2.54)
+				(name "P1_30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP16" input line)
+				(alternate "FLEXIO0_D30" bidirectional line)
+				(alternate "I3C0_SDA" bidirectional line)
+				(alternate "LPI2C0_SDA" bidirectional line)
+				(alternate "TRIG_OUT3" output line)
+				(alternate "XTAL48M" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -97.79 180)
+				(length 2.54)
+				(name "P1_31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP17" input line)
+				(alternate "EXTAL48M" input line)
+				(alternate "FLEXIO0_D31" bidirectional line)
+				(alternate "I3C0_SCL" bidirectional line)
+				(alternate "LPI2C0_SCL" bidirectional line)
+				(alternate "TRIG_IN4" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -217.17 180)
+				(length 2.54)
+				(name "P4_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CLKOUT" output line)
+				(alternate "CT4_MAT0" output line)
+				(alternate "FLEXIO0_D10" bidirectional line)
+				(alternate "LPI2C2_SDAS" bidirectional line)
+				(alternate "LPUART3_RXD" input line)
+				(alternate "PWM0_A2" bidirectional line)
+				(alternate "SmartDMA_PIO22" bidirectional line)
+				(alternate "WUU0_IN16" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -219.71 180)
+				(length 2.54)
+				(name "P4_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT4_MAT1" output line)
+				(alternate "FLEXIO0_D11" bidirectional line)
+				(alternate "LPI2C2_SCL" bidirectional line)
+				(alternate "LPUART4_TXD" output line)
+				(alternate "PWM0_B2" bidirectional line)
+				(alternate "SmartDMA_PIO23" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -222.25 180)
+				(length 2.54)
+				(name "P4_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT4_MAT2" output line)
+				(alternate "FLEXIO0_D12" bidirectional line)
+				(alternate "LPI2C2_SDA" bidirectional line)
+				(alternate "LPUART4_RXD" input line)
+				(alternate "PWM0_A1" bidirectional line)
+				(alternate "SmartDMA_PIO24" bidirectional line)
+				(alternate "WUU0_IN17" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -224.79 180)
+				(length 2.54)
+				(name "P4_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT4_MAT3" output line)
+				(alternate "FLEXIO0_D13" bidirectional line)
+				(alternate "LPI2C2_SCLS" bidirectional line)
+				(alternate "LPUART3_TXD" output line)
+				(alternate "PWM0_B1" bidirectional line)
+				(alternate "SmartDMA_PIO25" bidirectional line)
+				(alternate "TRIG_OUT3" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -227.33 180)
+				(length 2.54)
+				(name "P4_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP6" input line)
+				(alternate "FLEXIO0_D14" bidirectional line)
+				(alternate "LPI2C2_HREQ" bidirectional line)
+				(alternate "LPUART3_CTS_B" input line)
+				(alternate "PWM0_A0" bidirectional line)
+				(alternate "SmartDMA_PIO26" bidirectional line)
+				(alternate "TRIG_IN4" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -229.87 180)
+				(length 2.54)
+				(name "P4_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP7" input line)
+				(alternate "FLEXIO0_D15" bidirectional line)
+				(alternate "LPUART3_RTS_B" output line)
+				(alternate "PWM0_B0" bidirectional line)
+				(alternate "SmartDMA_PIO27" bidirectional line)
+				(alternate "TRIG_IN5" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -102.87 180)
+				(length 2.54)
+				(name "P2_0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A0" input line)
+				(alternate "CT2_MAT0" output line)
+				(alternate "CT_INP16" input line)
+				(alternate "FLEXIO0_D8" bidirectional line)
+				(alternate "LPUART0_RXD" input line)
+				(alternate "LPUART4_CTS_B" input line)
+				(alternate "SmartDMA_PIO24" bidirectional line)
+				(alternate "TRIG_IN6" input line)
+				(alternate "WUU0_IN18" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -105.41 180)
+				(length 2.54)
+				(name "P2_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A0" input line)
+				(alternate "CT2_MAT1" output line)
+				(alternate "CT_INP17" input line)
+				(alternate "FLEXIO0_D9" bidirectional line)
+				(alternate "LPUART0_TXD" output line)
+				(alternate "LPUART4_RTS_B" output line)
+				(alternate "SmartDMA_PIO25" bidirectional line)
+				(alternate "TRIG_IN7" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -107.95 180)
+				(length 2.54)
+				(name "P2_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A4" input line)
+				(alternate "CMP0_IN0" input line)
+				(alternate "CMP1_INN4" input line)
+				(alternate "CT2_MAT2" output line)
+				(alternate "CT_INP12" input line)
+				(alternate "DAC0_OUT" bidirectional line)
+				(alternate "FLEXIO0_D10" bidirectional line)
+				(alternate "ISP_UART_TXD" output line)
+				(alternate "LPUART0_RTS_B" output line)
+				(alternate "LPUART2_TXD" output line)
+				(alternate "SmartDMA_PIO26" bidirectional line)
+				(alternate "TRIG_IN6" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -110.49 180)
+				(length 2.54)
+				(name "P2_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A3" input line)
+				(alternate "ADC1_A4" input line)
+				(alternate "CMP1_IN0" input line)
+				(alternate "CT2_MAT3" output line)
+				(alternate "CT_INP13" input line)
+				(alternate "FLEXIO0_D11" bidirectional line)
+				(alternate "ISP_UART_RXD" input line)
+				(alternate "LPUART0_CTS_B" input line)
+				(alternate "LPUART2_RXD" input line)
+				(alternate "SmartDMA_PIO27" bidirectional line)
+				(alternate "TRIG_IN7" input line)
+				(alternate "WUU0_IN19" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -113.03 180)
+				(length 2.54)
+				(name "P2_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A1" input line)
+				(alternate "CT1_MAT0" output line)
+				(alternate "CT_INP14" input line)
+				(alternate "FLEXIO0_D12" bidirectional line)
+				(alternate "LPUART2_CTS_B" input line)
+				(alternate "SmartDMA_PIO28" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -115.57 180)
+				(length 2.54)
+				(name "P2_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A1" input line)
+				(alternate "CT1_MAT1" output line)
+				(alternate "CT_INP15" input line)
+				(alternate "FLEXIO0_D13" bidirectional line)
+				(alternate "LPUART2_RTS_B" output line)
+				(alternate "SmartDMA_PIO29" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -118.11 180)
+				(length 2.54)
+				(name "P2_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A3" input line)
+				(alternate "CT1_MAT2" output line)
+				(alternate "CT_INP18" input line)
+				(alternate "FLEXIO0_D14" bidirectional line)
+				(alternate "LPSPI1_PCS1" bidirectional line)
+				(alternate "LPUART4_RXD" input line)
+				(alternate "SmartDMA_PIO30" bidirectional line)
+				(alternate "TRIG_OUT4" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -120.65 180)
+				(length 2.54)
+				(name "P2_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A7" input line)
+				(alternate "ADC1_A7" input line)
+				(alternate "CT1_MAT3" output line)
+				(alternate "CT_INP19" input line)
+				(alternate "FLEXIO0_D15" bidirectional line)
+				(alternate "LPUART4_TXD" output line)
+				(alternate "SmartDMA_PIO31" bidirectional line)
+				(alternate "TRIG_IN5" input line)
+				(alternate "VREFI" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -123.19 180)
+				(length 2.54)
+				(name "P2_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT3_MAT2" output line)
+				(alternate "FLEXIO0_D18" bidirectional line)
+				(alternate "LPUART2_TXD" output line)
+				(alternate "SmartDMA_PIO14" bidirectional line)
+				(alternate "TRIG_OUT5" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -125.73 180)
+				(length 2.54)
+				(name "P2_11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT3_MAT3" output line)
+				(alternate "FLEXIO0_D19" bidirectional line)
+				(alternate "LPUART2_RXD" input line)
+				(alternate "SmartDMA_PIO15" bidirectional line)
+				(alternate "TRIG_IN4" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -128.27 180)
+				(length 2.54)
+				(name "P2_12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A5" input line)
+				(alternate "CAN0_RXD" input line)
+				(alternate "CT0_MAT0" output line)
+				(alternate "CT4_MAT0" output line)
+				(alternate "FLEXIO0_D20" bidirectional line)
+				(alternate "LPSPI1_SCK" bidirectional line)
+				(alternate "LPUART1_RXD" input line)
+				(alternate "OPAMP0_INP" bidirectional line)
+				(alternate "SmartDMA_PIO16" bidirectional line)
+				(alternate "USB0_VBUS_DET" bidirectional line)
+				(alternate "WUU0_IN20" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -130.81 180)
+				(length 2.54)
+				(name "P2_13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A5" input line)
+				(alternate "CAN0_TXD" output line)
+				(alternate "CT0_MAT1" output line)
+				(alternate "CT4_MAT1" output line)
+				(alternate "FLEXIO0_D21" bidirectional line)
+				(alternate "LPSPI1_SDO" bidirectional line)
+				(alternate "LPUART1_TXD" output line)
+				(alternate "OPAMP0_INN" bidirectional line)
+				(alternate "SmartDMA_PIO17" bidirectional line)
+				(alternate "TRIG_IN8" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -133.35 180)
+				(length 2.54)
+				(name "P2_15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A2" input line)
+				(alternate "CMP0_INP4" input line)
+				(alternate "CT0_MAT2" output line)
+				(alternate "CT4_MAT3" output line)
+				(alternate "FLEXIO0_D23" bidirectional line)
+				(alternate "LPSPI1_SDI" bidirectional line)
+				(alternate "LPUART1_RTS_B" output line)
+				(alternate "OPAMP0_OUT" bidirectional line)
+				(alternate "SmartDMA_PIO18" bidirectional line)
+				(alternate "TRIG_OUT4" output line)
+				(alternate "WUU0_IN21" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -135.89 180)
+				(length 2.54)
+				(name "P2_16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A6" input line)
+				(alternate "CT0_MAT2" output line)
+				(alternate "CT3_MAT0" output line)
+				(alternate "FLEXIO0_D24" bidirectional line)
+				(alternate "LPSPI1_SDI" bidirectional line)
+				(alternate "LPUART1_RTS_B" output line)
+				(alternate "SmartDMA_PIO19" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -138.43 180)
+				(length 2.54)
+				(name "P2_17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A6" input line)
+				(alternate "CT0_MAT3" output line)
+				(alternate "CT3_MAT1" output line)
+				(alternate "FLEXIO0_D25" bidirectional line)
+				(alternate "LPSPI1_PCS0" bidirectional line)
+				(alternate "LPUART1_CTS_B" input line)
+				(alternate "SmartDMA_PIO20" bidirectional line)
+				(alternate "TRIG_IN9" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -140.97 180)
+				(length 2.54)
+				(name "P2_19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A2" input line)
+				(alternate "CMP1_INP4" input line)
+				(alternate "CT3_MAT3" output line)
+				(alternate "FLEXIO0_D27" bidirectional line)
+				(alternate "SmartDMA_PIO21" bidirectional line)
+				(alternate "TRIG_OUT5" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -143.51 180)
+				(length 2.54)
+				(name "P2_20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT2_MAT0" output line)
+				(alternate "FLEXIO0_D28" bidirectional line)
+				(alternate "LPSPI1_PCS2" bidirectional line)
+				(alternate "SmartDMA_PIO22" bidirectional line)
+				(alternate "TRIG_IN8" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -146.05 180)
+				(length 2.54)
+				(name "P2_21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT2_MAT1" output line)
+				(alternate "FLEXIO0_D29" bidirectional line)
+				(alternate "LPSPI1_PCS3" bidirectional line)
+				(alternate "SmartDMA_PIO23" bidirectional line)
+				(alternate "TRIG_IN9" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -148.59 180)
+				(length 2.54)
+				(name "P2_23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CMP0_INN4" input line)
+				(alternate "CT2_MAT3" output line)
+				(alternate "FLEXIO0_D31" bidirectional line)
+				(alternate "TRIG_OUT5" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -6.35 180)
+				(length 2.54)
+				(name "USB0_DM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -3.81 180)
+				(length 2.54)
+				(name "USB0_DP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -212.09 180)
+				(length 2.54)
+				(name "P3_31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A20" input line)
+				(alternate "CT0_MAT3" output line)
+				(alternate "FLEXIO0_D31" bidirectional line)
+				(alternate "LPI2C3_SDAS" bidirectional line)
+				(alternate "LPTMR0_ALT2" bidirectional line)
+				(alternate "LPUART4_CTS_B" input line)
+				(alternate "PWM1_B0" bidirectional line)
+				(alternate "SmartDMA_PIO31" bidirectional line)
+				(alternate "TAMPER0" bidirectional line)
+				(alternate "TRIG_IN10" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -209.55 180)
+				(length 2.54)
+				(name "P3_30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A21" input line)
+				(alternate "CT0_MAT2" output line)
+				(alternate "FLEXIO0_D30" bidirectional line)
+				(alternate "LPI2C3_SCLS" bidirectional line)
+				(alternate "LPUART4_RTS_B" output line)
+				(alternate "PWM1_A0" bidirectional line)
+				(alternate "SmartDMA_PIO30" bidirectional line)
+				(alternate "TRIG_OUT6" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -207.01 180)
+				(length 2.54)
+				(name "P3_29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "50"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_A22" input line)
+				(alternate "CT3_MAT3" output line)
+				(alternate "CT_INP3" input line)
+				(alternate "FLEXIO0_D29" bidirectional line)
+				(alternate "ISPMODE_N" input line)
+				(alternate "LPI2C3_HREQ" bidirectional line)
+				(alternate "SmartDMA_PIO29" bidirectional line)
+				(alternate "TAMPER1" bidirectional line)
+				(alternate "WUU0_IN27" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -204.47 180)
+				(length 2.54)
+				(name "P3_28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "51"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT3_MAT2" output line)
+				(alternate "CT_INP12" input line)
+				(alternate "FLEXIO0_D28" bidirectional line)
+				(alternate "LPI2C3_SDA" bidirectional line)
+				(alternate "LPUART4_RXD" input line)
+				(alternate "PWM1_B3" bidirectional line)
+				(alternate "SmartDMA_PIO28" bidirectional line)
+				(alternate "TRIG_IN11" input line)
+				(alternate "WUU0_IN26" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -201.93 180)
+				(length 2.54)
+				(name "P3_27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "52"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT3_MAT1" output line)
+				(alternate "CT_INP13" input line)
+				(alternate "FLEXIO0_D27" bidirectional line)
+				(alternate "LPI2C3_SCL" bidirectional line)
+				(alternate "LPUART4_TXD" output line)
+				(alternate "PWM1_A3" bidirectional line)
+				(alternate "SmartDMA_PIO27" bidirectional line)
+				(alternate "TRIG_OUT7" output line)
+				(alternate "WUU0_IN30" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -199.39 180)
+				(length 2.54)
+				(name "P3_22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "53"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP10" input line)
+				(alternate "FLEXIO0_D30" bidirectional line)
+				(alternate "LPUART1_RTS_B" output line)
+				(alternate "PWM1_X2" bidirectional line)
+				(alternate "SmartDMA_PIO22" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -196.85 180)
+				(length 2.54)
+				(name "P3_21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "54"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT2_MAT3" output line)
+				(alternate "FLEXIO0_D29" bidirectional line)
+				(alternate "LPI2C3_SCL" bidirectional line)
+				(alternate "LPUART1_TXD" output line)
+				(alternate "PWM0_X3" bidirectional line)
+				(alternate "PWM1_B3" bidirectional line)
+				(alternate "SmartDMA_PIO21" bidirectional line)
+				(alternate "TRIG_OUT1" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -194.31 180)
+				(length 2.54)
+				(name "P3_20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "55"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT2_MAT2" output line)
+				(alternate "FLEXIO0_D28" bidirectional line)
+				(alternate "LPI2C3_SDA" bidirectional line)
+				(alternate "LPUART1_RXD" input line)
+				(alternate "PWM0_X2" bidirectional line)
+				(alternate "PWM1_A3" bidirectional line)
+				(alternate "SmartDMA_PIO20" bidirectional line)
+				(alternate "TRIG_OUT0" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -191.77 180)
+				(length 2.54)
+				(name "P3_19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "56"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT2_MAT1" output line)
+				(alternate "FLEXIO0_D27" bidirectional line)
+				(alternate "LPUART4_TXD" output line)
+				(alternate "PWM0_X1" bidirectional line)
+				(alternate "PWM1_X1" bidirectional line)
+				(alternate "SmartDMA_PIO19" bidirectional line)
+				(alternate "TAMPER4" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -189.23 180)
+				(length 2.54)
+				(name "P3_18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "57"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT2_MAT0" output line)
+				(alternate "FLEXIO0_D26" bidirectional line)
+				(alternate "LPUART4_RXD" input line)
+				(alternate "PWM0_X0" bidirectional line)
+				(alternate "PWM1_X0" bidirectional line)
+				(alternate "SmartDMA_PIO18" bidirectional line)
+				(alternate "TAMPER5" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -186.69 180)
+				(length 2.54)
+				(name "P3_17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "58"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP9" input line)
+				(alternate "FLEXIO0_D25" bidirectional line)
+				(alternate "LPUART4_CTS_B" input line)
+				(alternate "PWM1_B0" bidirectional line)
+				(alternate "SmartDMA_PIO17" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -184.15 180)
+				(length 2.54)
+				(name "P3_16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "59"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP8" input line)
+				(alternate "FLEXIO0_D24" bidirectional line)
+				(alternate "LPUART4_RTS_B" output line)
+				(alternate "PWM1_A0" bidirectional line)
+				(alternate "SmartDMA_PIO16" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -181.61 180)
+				(length 2.54)
+				(name "P3_15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "60"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP7" input line)
+				(alternate "FLEXIO0_D23" bidirectional line)
+				(alternate "LPUART2_TXD" output line)
+				(alternate "LPUART3_RTS_B" output line)
+				(alternate "PWM0_X3" bidirectional line)
+				(alternate "PWM1_B1" bidirectional line)
+				(alternate "SmartDMA_PIO15" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -179.07 180)
+				(length 2.54)
+				(name "P3_14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "61"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP6" input line)
+				(alternate "FLEXIO0_D22" bidirectional line)
+				(alternate "LPUART2_RXD" input line)
+				(alternate "LPUART3_CTS_B" input line)
+				(alternate "PWM0_X2" bidirectional line)
+				(alternate "PWM1_A1" bidirectional line)
+				(alternate "SmartDMA_PIO14" bidirectional line)
+				(alternate "WUU0_IN25" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -176.53 180)
+				(length 2.54)
+				(name "P3_13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "62"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT1_MAT3" output line)
+				(alternate "FLEXIO0_D21" bidirectional line)
+				(alternate "LPUART2_CTS_B" input line)
+				(alternate "LPUART3_RXD" input line)
+				(alternate "PWM0_X1" bidirectional line)
+				(alternate "PWM1_B2" bidirectional line)
+				(alternate "SmartDMA_PIO13" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -173.99 180)
+				(length 2.54)
+				(name "P3_12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "63"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT1_MAT2" output line)
+				(alternate "FLEXIO0_D20" bidirectional line)
+				(alternate "LPUART2_RTS_B" output line)
+				(alternate "LPUART3_TXD" output line)
+				(alternate "PWM0_X0" bidirectional line)
+				(alternate "PWM1_A2" bidirectional line)
+				(alternate "SmartDMA_PIO12" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -171.45 180)
+				(length 2.54)
+				(name "P3_11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "66"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT1_MAT1" output line)
+				(alternate "FLEXIO0_D19" bidirectional line)
+				(alternate "LPSPI1_PCS0" bidirectional line)
+				(alternate "LPUART1_CTS_B" input line)
+				(alternate "PWM0_B2" bidirectional line)
+				(alternate "SmartDMA_PIO11" bidirectional line)
+				(alternate "TRIG_IN6" input line)
+				(alternate "WUU0_IN24" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -168.91 180)
+				(length 2.54)
+				(name "P3_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "67"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT1_MAT0" output line)
+				(alternate "FLEXIO0_D18" bidirectional line)
+				(alternate "LPSPI1_SCK" bidirectional line)
+				(alternate "LPUART1_RTS_B" output line)
+				(alternate "PWM0_A2" bidirectional line)
+				(alternate "SmartDMA_PIO10" bidirectional line)
+				(alternate "TRIG_IN5" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -166.37 180)
+				(length 2.54)
+				(name "P3_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "68"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP5" input line)
+				(alternate "FLEXIO0_D17" bidirectional line)
+				(alternate "LPSPI1_SDI" bidirectional line)
+				(alternate "LPUART1_TXD" output line)
+				(alternate "PWM0_B1" bidirectional line)
+				(alternate "SmartDMA_PIO9" bidirectional line)
+				(alternate "TRIG_IN4" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -163.83 180)
+				(length 2.54)
+				(name "P3_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "69"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CLKOUT" output line)
+				(alternate "CT_INP4" input line)
+				(alternate "FLEXIO0_D16" bidirectional line)
+				(alternate "LPSPI1_SDO" bidirectional line)
+				(alternate "LPUART1_RXD" input line)
+				(alternate "PWM0_A1" bidirectional line)
+				(alternate "SmartDMA_PIO8" bidirectional line)
+				(alternate "TRIG_IN3" input line)
+				(alternate "WUU0_IN23" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -161.29 180)
+				(length 2.54)
+				(name "P3_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "70"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT4_MAT3" output line)
+				(alternate "FLEXIO0_D15" bidirectional line)
+				(alternate "LPSPI1_PCS2" bidirectional line)
+				(alternate "LPUART3_CTS_B" input line)
+				(alternate "PWM0_B3" bidirectional line)
+				(alternate "PWM1_B0" bidirectional line)
+				(alternate "SmartDMA_PIO7" bidirectional line)
+				(alternate "TRIG_IN2" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -158.75 180)
+				(length 2.54)
+				(name "P3_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "71"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CLKOUT" output line)
+				(alternate "CT4_MAT2" output line)
+				(alternate "FLEXIO0_D14" bidirectional line)
+				(alternate "FREQME_CLK_OUT1" bidirectional line)
+				(alternate "LPSPI1_PCS3" bidirectional line)
+				(alternate "LPUART3_RTS_B" output line)
+				(alternate "PWM0_A3" bidirectional line)
+				(alternate "PWM1_A0" bidirectional line)
+				(alternate "SmartDMA_PIO6" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -156.21 180)
+				(length 2.54)
+				(name "P3_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "72"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP17" input line)
+				(alternate "FLEXIO0_D9" bidirectional line)
+				(alternate "FREQME_CLK_OUT0" bidirectional line)
+				(alternate "LPUART3_TXD" output line)
+				(alternate "PWM0_B0" bidirectional line)
+				(alternate "PWM1_X1" bidirectional line)
+				(alternate "SmartDMA_PIO1" bidirectional line)
+				(alternate "TRIG_IN1" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -153.67 180)
+				(length 2.54)
+				(name "P3_0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "73"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP16" input line)
+				(alternate "FLEXIO0_D8" bidirectional line)
+				(alternate "LPUART3_RXD" input line)
+				(alternate "PWM0_A0" bidirectional line)
+				(alternate "PWM1_X0" bidirectional line)
+				(alternate "SmartDMA_PIO0" bidirectional line)
+				(alternate "TRIG_IN0" input line)
+				(alternate "WUU0_IN22" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -11.43 180)
+				(length 2.54)
+				(name "P0_0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "76"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP0" input line)
+				(alternate "FLEXIO0_D0" bidirectional line)
+				(alternate "LPSPI0_PCS0" bidirectional line)
+				(alternate "LPUART0_RTS_B" output line)
+				(alternate "SWDIO" bidirectional line)
+				(alternate "TMS" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -13.97 180)
+				(length 2.54)
+				(name "P0_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "77"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP1" input line)
+				(alternate "FLEXIO0_D1" bidirectional line)
+				(alternate "LPSPI0_SDI" bidirectional line)
+				(alternate "LPUART0_CTS_B" input line)
+				(alternate "SWCLK" input line)
+				(alternate "TCLK" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -16.51 180)
+				(length 2.54)
+				(name "P0_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "78"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT0_MAT0" output line)
+				(alternate "FLEXIO0_D2" bidirectional line)
+				(alternate "I3C0_PUR" bidirectional line)
+				(alternate "LPSPI0_SCK" bidirectional line)
+				(alternate "LPUART0_RXD" input line)
+				(alternate "SWO" bidirectional line)
+				(alternate "TDO" bidirectional line)
+				(alternate "UTICK_CAP0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -19.05 180)
+				(length 2.54)
+				(name "P0_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "79"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A14" input line)
+				(alternate "CMP0_OUT" output line)
+				(alternate "CMP1_IN1" input line)
+				(alternate "CT0_MAT1" output line)
+				(alternate "FLEXIO0_D3" bidirectional line)
+				(alternate "LPSPI0_SDO" bidirectional line)
+				(alternate "LPUART0_TXD" output line)
+				(alternate "TDI" bidirectional line)
+				(alternate "UTICK_CAP1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -21.59 180)
+				(length 2.54)
+				(name "P0_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "80"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A15" input line)
+				(alternate "CLKOUT" output line)
+				(alternate "CMP1_OUT" output line)
+				(alternate "CT_INP2" input line)
+				(alternate "FLEXIO0_D6" bidirectional line)
+				(alternate "ISPMODE_N" input line)
+				(alternate "LPI2C0_HREQ" bidirectional line)
+				(alternate "LPSPI0_PCS1" bidirectional line)
+				(alternate "SmartDMA_PIO2" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -24.13 180)
+				(length 2.54)
+				(name "P0_14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "81"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP2" input line)
+				(alternate "FLEXIO0_D6" bidirectional line)
+				(alternate "SmartDMA_PIO4" bidirectional line)
+				(alternate "UTICK_CAP0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -26.67 180)
+				(length 2.54)
+				(name "P0_15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "82"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT_INP3" input line)
+				(alternate "FLEXIO0_D7" bidirectional line)
+				(alternate "SmartDMA_PIO5" bidirectional line)
+				(alternate "UTICK_CAP1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -29.21 180)
+				(length 2.54)
+				(name "P0_16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "83"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT0_MAT0" output line)
+				(alternate "FLEXIO0_D0" bidirectional line)
+				(alternate "I3C0_SDA" bidirectional line)
+				(alternate "LPI2C0_SDA" bidirectional line)
+				(alternate "LPSPI0_PCS2" bidirectional line)
+				(alternate "SmartDMA_PIO6" bidirectional line)
+				(alternate "UTICK_CAP2" bidirectional line)
+				(alternate "WUU0_IN2" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -31.75 180)
+				(length 2.54)
+				(name "P0_17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "84"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CT0_MAT1" output line)
+				(alternate "FLEXIO0_D1" bidirectional line)
+				(alternate "I3C0_SCL" bidirectional line)
+				(alternate "LPI2C0_SCL" bidirectional line)
+				(alternate "LPSPI0_PCS3" bidirectional line)
+				(alternate "SmartDMA_PIO7" bidirectional line)
+				(alternate "UTICK_CAP3" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -34.29 180)
+				(length 2.54)
+				(name "P0_18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "85"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A8" input line)
+				(alternate "CMP0_OUT" output line)
+				(alternate "CT0_MAT2" output line)
+				(alternate "FLEXIO0_D2" bidirectional line)
+				(alternate "LPI2C0_SCLS" bidirectional line)
+				(alternate "SmartDMA_PIO8" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -36.83 180)
+				(length 2.54)
+				(name "P0_19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "86"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A9" input line)
+				(alternate "CMP1_OUT" output line)
+				(alternate "CT0_MAT3" output line)
+				(alternate "FLEXIO0_D3" bidirectional line)
+				(alternate "LPI2C0_SDAS" bidirectional line)
+				(alternate "SmartDMA_PIO9" bidirectional line)
+				(alternate "WUU0_IN3" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -39.37 180)
+				(length 2.54)
+				(name "P0_20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "87"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A10" input line)
+				(alternate "CT_INP0" input line)
+				(alternate "FLEXIO0_D4" bidirectional line)
+				(alternate "LPUART0_RXD" input line)
+				(alternate "SmartDMA_PIO10" bidirectional line)
+				(alternate "WUU0_IN4" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -41.91 180)
+				(length 2.54)
+				(name "P0_21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "88"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A11" input line)
+				(alternate "CT_INP1" input line)
+				(alternate "FLEXIO0_D5" bidirectional line)
+				(alternate "LPUART0_TXD" output line)
+				(alternate "SmartDMA_PIO11" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -44.45 180)
+				(length 2.54)
+				(name "P0_22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "89"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A12" input line)
+				(alternate "CT0_MAT0" output line)
+				(alternate "CT_INP2" input line)
+				(alternate "FLEXIO0_D6" bidirectional line)
+				(alternate "LPUART0_RTS_B" output line)
+				(alternate "SmartDMA_PIO12" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -46.99 180)
+				(length 2.54)
+				(name "P0_23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "90"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A13" input line)
+				(alternate "CT0_MAT1" output line)
+				(alternate "CT_INP3" input line)
+				(alternate "FLEXIO0_D7" bidirectional line)
+				(alternate "LPUART0_CTS_B" input line)
+				(alternate "SmartDMA_PIO13" bidirectional line)
+				(alternate "WUU0_IN5" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -52.07 180)
+				(length 2.54)
+				(name "P1_0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "91"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A16" input line)
+				(alternate "CMP0_IN3" input line)
+				(alternate "CT0_MAT2" output line)
+				(alternate "CT_INP4" input line)
+				(alternate "FLEXIO0_D8" bidirectional line)
+				(alternate "LPI2C1_SDA" bidirectional line)
+				(alternate "LPSPI0_SDO" bidirectional line)
+				(alternate "LPTMR0_ALT3" bidirectional line)
+				(alternate "TRIG_IN0" input line)
+				(alternate "WUU0_IN6" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -54.61 180)
+				(length 2.54)
+				(name "P1_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "92"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A17" input line)
+				(alternate "CMP1_IN3" input line)
+				(alternate "CT0_MAT3" output line)
+				(alternate "CT_INP5" input line)
+				(alternate "FLEXIO0_D9" bidirectional line)
+				(alternate "LPI2C1_SCL" bidirectional line)
+				(alternate "LPSPI0_SCK" bidirectional line)
+				(alternate "TRIG_IN1" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -57.15 180)
+				(length 2.54)
+				(name "P1_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "93"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A18" input line)
+				(alternate "CAN0_TXD" output line)
+				(alternate "CT1_MAT0" output line)
+				(alternate "CT_INP0" input line)
+				(alternate "FLEXIO0_D10" bidirectional line)
+				(alternate "LPI2C1_SDAS" bidirectional line)
+				(alternate "LPSPI0_SDI" bidirectional line)
+				(alternate "TRIG_OUT0" output line)
+			)
+			(pin bidirectional line
+				(at 15.24 -59.69 180)
+				(length 2.54)
+				(name "P1_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "94"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A19" input line)
+				(alternate "CAN0_RXD" input line)
+				(alternate "CMP0_IN1" input line)
+				(alternate "CT1_MAT1" output line)
+				(alternate "CT_INP1" input line)
+				(alternate "FLEXIO0_D11" bidirectional line)
+				(alternate "LPI2C1_SCLS" bidirectional line)
+				(alternate "LPSPI0_PCS0" bidirectional line)
+				(alternate "TRIG_OUT1" output line)
+				(alternate "WUU0_IN7" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -62.23 180)
+				(length 2.54)
+				(name "P1_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "97"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A20" input line)
+				(alternate "CMP0_IN2" input line)
+				(alternate "CT1_MAT2" output line)
+				(alternate "FLEXIO0_D12" bidirectional line)
+				(alternate "FREQME_CLK_IN0" input line)
+				(alternate "LPSPI0_PCS3" bidirectional line)
+				(alternate "LPUART2_RXD" input line)
+				(alternate "SmartDMA_PIO0" bidirectional line)
+				(alternate "WUU0_IN8" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -64.77 180)
+				(length 2.54)
+				(name "P1_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "98"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A21" input line)
+				(alternate "CMP1_IN2" input line)
+				(alternate "CT1_MAT3" output line)
+				(alternate "FLEXIO0_D13" bidirectional line)
+				(alternate "FREQME_CLK_IN1" input line)
+				(alternate "LPSPI0_PCS2" bidirectional line)
+				(alternate "LPUART2_TXD" output line)
+				(alternate "SmartDMA_PIO1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 15.24 -67.31 180)
+				(length 2.54)
+				(name "P1_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "99"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A22" input line)
+				(alternate "CT4_MAT0" output line)
+				(alternate "CT_INP6" input line)
+				(alternate "FLEXIO0_D14" bidirectional line)
+				(alternate "LPSPI0_PCS1" bidirectional line)
+				(alternate "LPUART2_RTS_B" output line)
+				(alternate "SmartDMA_PIO2" bidirectional line)
+				(alternate "TRIG_IN2" input line)
+			)
+			(pin bidirectional line
+				(at 15.24 -69.85 180)
+				(length 2.54)
+				(name "P1_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "100"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC0_A23" input line)
+				(alternate "CT4_MAT1" output line)
+				(alternate "CT_INP7" input line)
+				(alternate "FLEXIO0_D15" bidirectional line)
+				(alternate "LPUART2_CTS_B" input line)
+				(alternate "SmartDMA_PIO3" bidirectional line)
+				(alternate "TRIG_OUT2" output line)
+				(alternate "WUU0_IN9" input line)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "nPM1300-QEAA"
 		(exclude_from_sim no)
 		(in_bom yes)
