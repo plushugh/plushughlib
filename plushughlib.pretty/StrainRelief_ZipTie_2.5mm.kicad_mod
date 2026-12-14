@@ -1,0 +1,184 @@
+(footprint "StrainRelief_ZipTie_2.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2xNPTH slots 1.5x3.5mm, 6mm spacing, for 2.5 mm nylon ziptie for wires along Y")
+	(tags "strain relief zip tie cable tie plushughlib")
+	(property "Reference" "REF**"
+		(at 0 -3.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "85b7220c-9dc5-4bf9-a726-696136a85900")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "StrainRelief_ZipTie_2.5mm"
+		(at 0 3.2 0)
+		(layer "F.Fab")
+		(uuid "5c5353ae-f96c-452c-b173-e805960a8c7a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b080879a-c5c0-45c3-9bee-ce655d50937a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eaa63abb-de91-4ea5-b22e-c655b2d68d20")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.15 -1.75)
+		(end -4.15 1.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b932bfba-66b4-4c84-8065-775144975df6")
+	)
+	(fp_line
+		(start 4.15 -1.75)
+		(end 4.15 1.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eec8dd18-9ca3-4785-8c15-aa4eb12aa63c")
+	)
+	(fp_line
+		(start -4.55 -2.55)
+		(end 4.55 -2.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b0b12c57-2369-4b53-93b4-d063a070fdcd")
+	)
+	(fp_line
+		(start -4.55 2.55)
+		(end -4.55 -2.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "27d7c7da-2934-478a-9fec-93258955c497")
+	)
+	(fp_line
+		(start 4.55 -2.55)
+		(end 4.55 2.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e72ad557-a249-458b-97d7-3c31f92f5c04")
+	)
+	(fp_line
+		(start 4.55 2.55)
+		(end -4.55 2.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2dc5e029-86d4-4f3f-9598-118d4d8dac63")
+	)
+	(fp_line
+		(start -1.95 -1.25)
+		(end 1.95 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f84b4243-62d2-49c8-91b1-4e69f645b5c0")
+	)
+	(fp_line
+		(start -1.95 1.25)
+		(end -1.95 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "febc8c88-d7fd-47b4-b3ef-c9a4bb244ea0")
+	)
+	(fp_line
+		(start 0 -2.5)
+		(end 0 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3015010b-8632-4f7c-b262-8375b24452e3")
+	)
+	(fp_line
+		(start 1.95 -1.25)
+		(end 1.95 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3aa8b2b4-3f14-4e1f-a2bb-1b7f4cc0eab8")
+	)
+	(fp_line
+		(start 1.95 1.25)
+		(end -1.95 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "93a37d25-b4e8-4f3c-a79b-5bc34d599115")
+	)
+	(pad "" np_thru_hole oval
+		(at -3 0)
+		(size 1.5 3.5)
+		(drill oval 1.5 3.5)
+		(layers "*.Cu" "*.Mask")
+		(clearance 0.5)
+		(uuid "e50e24c1-c74f-454d-83e6-1bb409667734")
+	)
+	(pad "" np_thru_hole oval
+		(at 3 0)
+		(size 1.5 3.5)
+		(drill oval 1.5 3.5)
+		(layers "*.Cu" "*.Mask")
+		(clearance 0.5)
+		(uuid "9a163aa5-3150-422f-ac3a-4abf3a8d051e")
+	)
+	(embedded_fonts no)
+)
